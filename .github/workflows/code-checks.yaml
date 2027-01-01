@@ -23,24 +23,20 @@ concurrency:
 
 jobs:
   type-check:
-    name: TypeScript (Node ${{ matrix.node }})
+    name: TypeScript
     # Skip on draft PRs to avoid burning Actions minutes on work-in-progress.
     if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        node: [20]
 
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Setup Node.js ${{ matrix.node }}
+      - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node }}
+          node-version-file: .node-version
           # No lockfile in this repo; key the npm cache off package.json so
           # setup-node can still restore ~/.npm between runs.
           cache: npm
