@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2](https://github.com/PomeloProductions/polis-theme-mantine/compare/v0.3.1...v0.3.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Consume @polisplatform/react from the npm registry, not github ([50c735b](https://github.com/PomeloProductions/polis-theme-mantine/commit/50c735b0b605e79ed19ae041a85f4494cc2072e3))
+* **deps:** Consume @polisplatform/react from the npm registry, not github ([89f52e3](https://github.com/PomeloProductions/polis-theme-mantine/commit/89f52e35b7a9a1f760904fa7c1ed6c83a45ea2e5))
+
 ## [0.3.1](https://github.com/PomeloProductions/polis-theme-mantine/compare/v0.3.0...v0.3.1) (2026-11-16)
 
 
